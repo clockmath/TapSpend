@@ -1,0 +1,16 @@
+:root { --paper:#FFF4E0; --surface:#FFFDF7; --ink:#1B1426; --soft:#6B6175; --lime:#C4F135; --tangerine:#FF6B35; }
+@media (prefers-color-scheme: dark) { :root { --paper:#16121F; --surface:#231D30; --ink:#FFF4E0; --soft:#B7ADC4; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 ui-rounded, -apple-system, "SF Pro Rounded", system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+.brand { font-size: 40px; font-weight: 900; letter-spacing: -1px; margin: 0; }
+.brand span { color: var(--tangerine); }
+.lang { float: right; font-weight: 800; color: var(--ink); }
+.card { background: var(--surface); border: 2px solid var(--ink); border-radius: 18px; box-shadow: 4px 4px 0 var(--ink); padding: 20px 22px; margin: 22px 0; }
+.card.hi { background: var(--lime); color: #1B1426; }
+h2 { font-size: 13px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--soft); margin: 0 0 8px; }
+.card.hi h2 { color: #1B1426; }
+h3 { margin: 18px 0 4px; }
+a { color: var(--tangerine); font-weight: 700; }
+small { color: var(--soft); }
+ul { padding-left: 20px; }
